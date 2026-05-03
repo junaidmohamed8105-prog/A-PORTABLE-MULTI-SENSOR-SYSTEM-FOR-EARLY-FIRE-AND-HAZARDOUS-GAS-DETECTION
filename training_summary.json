@@ -1,0 +1,70 @@
+{
+  "best_model": "Random Forest",
+  "dataset_size": 5450,
+  "danger_ratio": 0.4889908256880734,
+  "features": [
+    "mq1_adc",
+    "mq2_adc",
+    "mq3_adc",
+    "pulse",
+    "flame",
+    "max_sensor",
+    "mean_sensor",
+    "sensors_over_thresh"
+  ],
+  "thresholds": {
+    "MQ1_ADC": 350,
+    "MQ2_ADC": 400,
+    "MQ3_ADC": 300
+  },
+  "models": {
+    "Random Forest": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1_safe": 1.0,
+      "f1_danger": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    },
+    "Gradient Boosting": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1_safe": 1.0,
+      "f1_danger": 1.0,
+      "cv_mean": 1.0,
+      "cv_std": 0.0
+    },
+    "Extra Trees": {
+      "accuracy": 1.0,
+      "auc": 1.0,
+      "f1_safe": 1.0,
+      "f1_danger": 1.0,
+      "cv_mean": 0.999764982373678,
+      "cv_std": 0.00047003525264392997
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9862385321100917,
+      "auc": 0.9996766381142612,
+      "f1_safe": 0.9867139061116031,
+      "f1_danger": 0.9857278782112274,
+      "cv_mean": 0.9830457174304525,
+      "cv_std": 0.004621986328906681
+    },
+    "SVM (RBF)": {
+      "accuracy": 0.9972477064220183,
+      "auc": 0.9999595797642825,
+      "f1_safe": 0.9973142345568488,
+      "f1_danger": 0.9971777986829727,
+      "cv_mean": 0.9992954981588449,
+      "cv_std": 0.000575224224341678
+    },
+    "Neural Network (MLP)": {
+      "accuracy": 0.998165137614679,
+      "auc": 0.9997709519976017,
+      "f1_safe": 0.9982078853046595,
+      "f1_danger": 0.9981203007518797,
+      "cv_mean": 0.9976694818986823,
+      "cv_std": 0.002935223249338458
+    }
+  }
+}
